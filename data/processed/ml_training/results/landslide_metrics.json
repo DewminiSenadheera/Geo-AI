@@ -1,0 +1,17 @@
+{
+    "accuracy": 0.6009019165727171,
+    "balanced_accuracy": 0.5963593439363817,
+    "precision": 0.5373134328358209,
+    "recall": 0.5625,
+    "f1_score": 0.549618320610687,
+    "roc_auc": 0.6219350563286945,
+    "training_samples": 2773,
+    "testing_samples": 887,
+    "features": [
+        "elevation_m",
+        "slope_degrees",
+        "river_distance_m"
+    ],
+    "validation": "Spatial GroupShuffleSplit",
+    "label_note": "Historical landslide polygons vs NSDI low-hazard proxy polygons; not independently verified absence data."
+}

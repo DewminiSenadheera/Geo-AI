@@ -1,0 +1,14 @@
+{
+  "app.py": {
+    "exists": true,
+    "size": 44757
+  },
+  "requirements.txt": {
+    "exists": true,
+    "size": 191
+  },
+  "ml/train_model.py": {
+    "exists": true,
+    "size": 3112
+  }
+}

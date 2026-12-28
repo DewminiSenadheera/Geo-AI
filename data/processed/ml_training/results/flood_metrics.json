@@ -1,0 +1,21 @@
+{
+    "model": "RandomForestClassifier",
+    "validation": "GroupShuffleSplit using 0.2-degree spatial blocks",
+    "split_seed": 0,
+    "training_samples": 12475,
+    "testing_samples": 3608,
+    "training_spatial_blocks": 62,
+    "testing_spatial_blocks": 21,
+    "features": [
+        "elevation_m",
+        "slope_degrees",
+        "river_distance_m",
+        "rainfall_mm"
+    ],
+    "accuracy": 0.8741685144124168,
+    "balanced_accuracy": 0.6260191593859918,
+    "precision": 0.35514018691588783,
+    "recall": 0.3157894736842105,
+    "f1_score": 0.3343108504398827,
+    "roc_auc": 0.7746101877974725
+}

@@ -1,0 +1,51 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Ignore raw data by default
+data/raw/*
+
+# Allow required application data folders
+!data/raw/unesco_ditwah/
+data/raw/unesco_ditwah/*
+!data/raw/unesco_ditwah/flood_raster.tif
+!data/raw/unesco_ditwah/landslide_raster.tif
+
+!data/raw/sri_lanka_districts.geojson
+!data/raw/sri_lanka_districts_simplified.geojson
+
+# Ignore processed data by default
+data/processed/*
+
+# Allow model evaluation results
+!data/processed/ml_training/
+data/processed/ml_training/*
+!data/processed/ml_training/results/
+data/processed/ml_training/results/*
+!data/processed/ml_training/results/flood_metrics.json
+!data/processed/ml_training/results/landslide_metrics.json
+!data/processed/ml_training/results/flood_feature_importance.csv
+!data/processed/ml_training/results/landslide_feature_importance.csv
+!data/processed/ml_training/results/flood_confusion_matrix.csv
+!data/processed/ml_training/results/landslide_confusion_matrix.csv
+!data/processed/ml_training/results/flood_test_predictions.csv
+
+# Allow trained models
+!ml/
+!ml/models/
+
+# Ignore old backups
+app backup*.py
+app baackup*.py
+build_landslide_dataset.py.txt
+
+# Ignore reports by default
+reports/*
+!reports/.gitkeep
+
+# Ignore unnecessary old project copy
+Geo AI/
+
+# Ignore unrelated GEOAI folder
+GEOAI/
